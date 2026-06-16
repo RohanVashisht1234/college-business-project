@@ -1,0 +1,6 @@
+{
+  "name": "AeroLocal Concord Escrow",
+  "description": "An investor-grade, AI-first travel concierge platform connecting conversational trip planning with human-backed supplier orchestration, real-time local rep mediation, and WhatsApp notification capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
